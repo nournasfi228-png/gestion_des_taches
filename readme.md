@@ -16,4 +16,8 @@ entrer les informations demandées : prénom, matière et durée de révision.
 appuyer sur Entrée après chaque réponse
 # Commandes Git utilisées:
 git init : Permet de créer un dépôt Git local.
-git add : Permet de prép
+git add : Permet d'ajouter les fichiers à la zone de préparation.
+git commit : Permet d'enregistrer les modifications.
+git push : Permet d'envoyer les modifications vers GitHub.
+git pull : Permet de récupérer les modifications depuis GitHub.
+git status : Permet de vérifier l'état du dépôt Git.
